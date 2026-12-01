@@ -21,49 +21,36 @@ This repository contains my Java programming experiments and practical implement
 
 ##  Experiments
 
-| Experiment No. | Program Name | Description |
+| Program No. | Program Name | Description |
 |---|---|---|
 | 01 | Day.java | Java program to find the day of the week using LocalDate and command-line arguments. |
 
-| Experiment | Program | Description |
+| Program | Program Name | Description |
 |--------|--------|--------|
 | 02 | MatrixOperation.java | Implementation of matrix operations using 2D arrays and nested loops. |
 
-| Experiment | Program | Description |
+| Program | Program Name | Description |
 |--------|--------|--------|
 | 03 | Employee.java | Employee management using encapsulation, constructors, getters, setters and salary increment. |
 
-| Experiment | Program | Description |
+| Program | Program Name| Description |
 |--------|--------|--------|
 | 04 | Singleinheritance.java |Demonstration of single inheritance using Room and Bedroom classes. |
 
-| Experiment | Program | Description |
+| program | Program Name | Description |
 |--------|--------|--------|
 | 05 | EvenOdd.java | Even or Odd Number | Scanner, If-Else, Modulus Operator |
 
-| Experiment | Program | Description |
+| program | Program Name| Description |
 |--------|--------|--------|
 | 06 | AreaInterfaceDemo.java | Area Calculation Using Interface . Interface, Implements, Method Overriding, Polymorphism |
 
+| program | Program Name| Description |
+|--------|--------|--------|
+| 07 | MathOperationDemo.java | A Java program demonstrating mathematical operations using separate classes and static methods. |
 
-##  How to Run
 
-Compile the Java program:
 
-```bash
-javac Day.java
-```
-
-Execute the program with day, month and year as command-line arguments:
-
-```bash
-java Day 13 11 2026
-```
-
-**Output:**
-```text
-Friday
-```
 
 ## Learning Journey
 
