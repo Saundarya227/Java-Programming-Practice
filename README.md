@@ -49,6 +49,10 @@ This repository contains my Java programming experiments and practical implement
 |--------|--------|--------|
 | 07 | MathOperationDemo.java | A Java program demonstrating mathematical operations using separate classes and static methods. |
 
+| program | Program Name| Description |
+|--------|--------|--------|
+| 08 | Student_.java | A Java program demonstrating hybrid inheritance using classes and an interface. |
+
 
 
 
