@@ -53,6 +53,10 @@ This repository contains my Java programming experiments and practical implement
 |--------|--------|--------|
 | 08 | Student_.java | A Java program demonstrating hybrid inheritance using classes and an interface. |
 
+| program | Program Name| Description |
+|--------|--------|--------|
+| 09 | Stack.java/StackDemo.java | Implementation of Stack operations using arrays in Java. |
+
 
 
 
