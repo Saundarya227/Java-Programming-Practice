@@ -57,6 +57,10 @@ This repository contains my Java programming experiments and practical implement
 |--------|--------|--------|
 | 09 | Stack.java/StackDemo.java | Implementation of Stack operations using arrays in Java. |
 
+| program | Program Name| Description |
+|--------|--------|--------|
+| 10 | Java_Program1.java | Implementation of Java program for user-defined exception handling |
+
 
 
 
