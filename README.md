@@ -61,7 +61,9 @@ This repository contains my Java programming experiments and practical implement
 |--------|--------|--------|
 | 10 | Java_Program1.java | Implementation of Java program for user-defined exception handling |
 
-
+| program | Program Name| Description |
+|--------|--------|--------|
+| 11 | StandardCalculator.java | Program demonstrates Java GUI development using Swing components such as JFrame, JPanel, JButton, and JTextField to create an interactive calculator interface. It also illustrates event handling using ActionListener to perform arithmetic operations through user interactions. |
 
 
 ## Learning Journey
