@@ -65,6 +65,10 @@ This repository contains my Java programming experiments and practical implement
 |--------|--------|--------|
 | 11 | StandardCalculator.java | Program demonstrates Java GUI development using Swing components such as JFrame, JPanel, JButton, and JTextField to create an interactive calculator interface. It also illustrates event handling using ActionListener to perform arithmetic operations through user interactions. |
 
+| program | Program Name| Description |
+|--------|--------|--------|
+| 12 | SimpleKeyMouseDemo.java | This program demonstrates Java GUI development using Swing components and the implementation of KeyListener and MouseListener interfaces to handle keyboard and mouse events. |
+
 
 ## Learning Journey
 
